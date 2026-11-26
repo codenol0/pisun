@@ -1,0 +1,8 @@
+# build output
+pisun.exe
+src/pisun.ico
+src/icon-tool.exe
+dist/
+
+# downloaded engines (get-engines.cmd)
+bin/
